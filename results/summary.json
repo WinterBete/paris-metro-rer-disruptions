@@ -1,0 +1,60 @@
+{
+  "raw_rows": 65249,
+  "raw_columns": 20,
+  "station_rows": 1287,
+  "station_columns": 29,
+  "episodes": 28521,
+  "lines": 21,
+  "days": 699,
+  "observed_days": 699,
+  "known_duration": 28484,
+  "baseline_long": 0.3144221317230726,
+  "median_duration": 26.87,
+  "located": 17713,
+  "location_rate": 0.6210511552890853,
+  "stations_matched": 513,
+  "threshold": 35,
+  "high_count_stations": 131,
+  "clusters": 6,
+  "noise": 69,
+  "metrics": {
+    "prophet": {
+      "MAE": 8.744807270385866,
+      "RMSE": 10.340052533225956
+    },
+    "naive": {
+      "MAE": 7.821428571428571,
+      "RMSE": 9.704564463620788
+    }
+  },
+  "top_line": {
+    "line": "METRO 13",
+    "mode": "Metro",
+    "episodes": 3680,
+    "disruption_hours": 1591.2583333333334,
+    "median_minutes": 10.32,
+    "duration_known": 3680,
+    "interrupted_episodes": 376
+  },
+  "top_rule": {
+    "antecedent": "Cause=External / safety + Period=Off peak",
+    "consequent": "Duration >= 60 min",
+    "support": 0.0128493189158826,
+    "confidence": 0.7973856209150327,
+    "lift": 2.5360352865278912,
+    "count": 366
+  },
+  "top_station": {
+    "station_id": "109093",
+    "station": "Mairie de Montreuil",
+    "latitude": 48.86229941281997,
+    "longitude": 2.4415218094114346,
+    "episodes": 588,
+    "hotspot": true,
+    "cluster": 3
+  },
+  "next_7_mean": 44.924477150211395,
+  "next_14_total": 629.3534428952519,
+  "forecast_start": "2026-12-01",
+  "forecast_end": "2026-12-14"
+}

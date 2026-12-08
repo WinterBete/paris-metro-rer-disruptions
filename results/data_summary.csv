@@ -1,0 +1,21 @@
+variable,dtype,missing,distinct,range / domain
+date journee,object,0,699,2025-01-01 00:00:00+00:00 – 2026-11-30 00:00:00+00:00
+mode,object,0,2,"2 distinct; most frequent: trains, metros"
+ligne,object,0,21,"21 distinct; most frequent: Ligne D, Ligne C, Ligne A"
+date de début de l'incident,object,0,32394,2025-01-01 03:38:00+00:00 – 2026-12-01 00:45:12+00:00
+date de fin de l'incident,object,0,31315,2025-01-01 04:40:00+00:00 – 2026-12-01 01:55:50+00:00
+duree incident total (minutes),float64,6,9523,-91.97 – 1412
+duree perturbation total (minutes),float64,12619,8680,-91.97 – 1412
+duree blocage total (minutes),float64,43693,3302,-26.98 – 1315.67
+duree travaux total (minutes),float64,53635,555,-79.97 – 1386.18
+origine incident,object,1015,285,"285 distinct; most frequent: Travaux, Panne d'un train, Ajustement de l'intervalle entre les trains"
+index evenement,int64,0,34,0 – 33
+date de début evenement,object,0,51043,2025-01-01 03:38:00+00:00 – 2026-12-01 00:45:12+00:00
+date de fin evenement,object,0,54248,2025-01-01 04:40:00+00:00 – 2026-12-01 01:55:50+00:00
+duree evenement total (minutes),float64,509,11185,-99.93 – 1412
+statut evenement,object,0,4,"4 distinct; most frequent: pb, tx, bq"
+origine evenement,object,1000,326,"326 distinct; most frequent: Travaux, Panne d'un train, Panne de signalisation"
+titre evenement,object,0,8883,7 – 113 characters
+message evenement,object,0,40293,9 – 2105 characters
+id incident,object,0,28631,"28631 distinct; most frequent: 581994ec-0f25-11f0-88c2-0a58a9feac02, 37acdd50-4183-440e-b7d6-d06571045306, 22a1bd70-2362-11f0-b11a-0a58a9feac02"
+id evenement,object,0,55114,"55114 distinct; most frequent: 209bc1f3-4072-4aa7-9f97-b8fcc1cefc55, 5819f8c4-0f25-11f0-88c2-0a58a9feac02, 1680ad8c-10c8-11f0-8f48-0a58a9feac02"

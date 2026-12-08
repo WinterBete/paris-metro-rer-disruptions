@@ -1,0 +1,30 @@
+variable,dtype,missing,distinct,range / domain
+geo_point_2d,object,0,1183,"1183 distinct; most frequent: 48.79513817936382, 2.1351562241001183, 48.8809220066718, 2.3563285436704633, 48.876836953969864, 2.3247380468366297"
+geo_shape,object,0,1183,69 – 73 characters
+id_gares,int64,0,1287,1 – 1921
+id_gare_g,int64,0,1001,1 – 117126
+nom_gares,object,0,1018,"1018 distinct; most frequent: Gare du Nord, Saint-Lazare, Versailles-Chantiers"
+nom_so_gar,object,1200,67,"67 distinct; most frequent: Grande Arche, Parc des Expositions de Paris, Hôtel de Ville"
+nom_su_gar,object,1258,10,"10 distinct; most frequent: VITRY-SUR-SEINE, CHOISY-LE-ROI, CHATENAY-MALABRY"
+id_ref_zdc,int64,0,999,59403 – 490919
+nom_zdc,object,0,1001,"1001 distinct; most frequent: Gare du Nord, Gare Saint-Lazare, Gare Montparnasse"
+id_ref_zda,int64,0,1084,42142 – 494279
+nom_zda,object,0,1015,"1015 distinct; most frequent: Gare du Nord, Montparnasse Bienvenue, Versailles Chantiers"
+idrefliga,object,0,59,"59 distinct; most frequent: A01840, A01842, A01852"
+idrefligc,object,0,61,"61 distinct; most frequent: C01727, C01728, C01739"
+res_com,object,0,55,"55 distinct; most frequent: RER C, RER D, TRAIN J"
+indice_lig,object,0,41,"41 distinct; most frequent: C, 1, D"
+mode,object,0,6,"6 distinct; most frequent: METRO, TRAIN, TRAMWAY"
+tertrain,object,0,15,"15 distinct; most frequent: 0, TER HAUTS-DE-FRANCE, TER NORMANDIE"
+terrer,object,0,6,"6 distinct; most frequent: 0, RER C, RER A"
+termetro,object,0,18,"18 distinct; most frequent: 0, METRO 13, METRO 4"
+tertram,object,0,16,"16 distinct; most frequent: 0, TRAM 4, TRAM 8"
+terval,object,0,4,"4 distinct; most frequent: 0, ORLYVAL, CDGVAL"
+exploitant,object,0,11,"11 distinct; most frequent: RATP, SNCF, KEOLIS"
+idf,int64,0,2,0 – 1
+principal,int64,0,2,0 – 1
+date_mise,object,2,242,1837-08-26 00:00:00+00:00 – 2026-12-01 00:00:00+00:00
+x,float64,0,1183,0 – 738279
+y,float64,0,1182,0 – 6.92558e+06
+picto,object,155,39,136 – 136 characters
+nom_iv,object,0,1018,"1018 distinct; most frequent: Gare du Nord, Saint-Lazare, Versailles-Chantiers"
